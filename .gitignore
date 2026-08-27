@@ -1,0 +1,16 @@
+# Python virtual environment & cache
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment / Credentials (JANGAN UNGGAH PASSWORD)
+.env
+
+# Data CSV lokal (opsional: jika dataset terlalu besar >100MB)
+olist_dataset/
+*.csv
+*.zip
+
+# VS Code config
+.vscode/
